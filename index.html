@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FireShield Pro · Industrial Fire Suppression</title>
+  <!-- Google Font + Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <!-- ===== STICKY NAVIGATION ===== -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="logo"><i class="fas fa-shield-alt" style="color:#e85d2c; margin-right:8px;"></i> FireShield Pro</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#industries">Industries</a>
+        <a href="#systems">Systems</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="btn-primary nav-quote"><i class="fas fa-file-alt"></i> Request Quote</a>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Protecting Critical Equipment Before Disaster Strikes</h1>
+        <p class="hero-sub">We provide installation, inspection, maintenance, and emergency service for Firetrace and Reacton fire suppression systems.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary"><i class="fas fa-file-alt"></i> Request a Quote</a>
+          <a href="#" class="btn-outline"><i class="fas fa-phone-alt"></i> Emergency Service</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-slider" id="heroSlider">
+          <div class="slides-wrapper" id="slidesWrapper">
+            <div class="slide"><img src="images/1.jpg" alt="Industrial Fire Suppression 1"></div>
+            <div class="slide"><img src="images/2.jpg" alt="Industrial Fire Suppression 2"></div>
+            <div class="slide"><img src="images/3.jpg" alt="Industrial Fire Suppression 3"></div>
+          </div>
+          <div class="slider-dots" id="sliderDots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+          </div>
+          <button class="slider-arrow prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-arrow next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about">
+    <div class="container">
+      <h2 class="section-title">About FireShield Pro</h2>
+      <p class="about-text">We specialize in protecting industrial equipment using automatic fire suppression systems. With a focus on safety, reliability, and expert service, we partner with leading manufacturers like Firetrace and Reacton to deliver cutting-edge solutions for manufacturing, mining, and energy sectors across the United States.</p>
+    </div>
+  </section>
+
+  <!-- ===== STATISTICS ===== -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item"><i class="fas fa-fire-extinguisher"></i><span class="stat-number" data-target="500">500+</span><span>Systems Installed</span></div>
+      <div class="stat-item"><i class="fas fa-clock"></i><span class="stat-number" data-target="24">24/7</span><span>Emergency Support</span></div>
+      <div class="stat-item"><i class="fas fa-award"></i><span class="stat-number" data-target="15">15+</span><span>Years Experience</span></div>
+      <div class="stat-item"><i class="fas fa-map-usa"></i><span class="stat-number" data-target="50">50</span><span>States Covered</span></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="service-grid">
+        <div class="service-card"><i class="fas fa-fire-extinguisher"></i><h3>Installation</h3><p>Expert system installation for new & retrofitted equipment.</p></div>
+        <div class="service-card"><i class="fas fa-clipboard-check"></i><h3>Inspection & Testing</h3><p>Routine inspections to ensure code compliance.</p></div>
+        <div class="service-card"><i class="fas fa-tools"></i><h3>Preventive Maintenance</h3><p>Scheduled maintenance to maximize system life.</p></div>
+        <div class="service-card"><i class="fas fa-wrench"></i><h3>Repairs & Servicing</h3><p>Fast, reliable repairs by certified technicians.</p></div>
+        <div class="service-card"><i class="fas fa-clock"></i><h3>Emergency Support</h3><p>24/7 emergency response for critical failures.</p></div>
+        <div class="service-card"><i class="fas fa-arrow-up"></i><h3>System Upgrades</h3><p>Modernize older systems with new technology.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SYSTEMS ===== -->
+  <section class="systems" id="systems">
+    <div class="container">
+      <h2 class="section-title">Fire Suppression Systems</h2>
+      <div class="system-grid">
+        <div class="system-card">
+          <img src="images/4.jpg" alt="Firetrace System">
+          <h3>Firetrace Systems</h3>
+          <p>Automatic, direct-release fire suppression for enclosed machinery. Ideal for CNC, wind turbines, and mining equipment.</p>
+          <a href="#" class="btn-primary small">Learn More</a>
+        </div>
+        <div class="system-card">
+          <img src="images/5.jpg" alt="Reacton System">
+          <h3>Reacton Systems</h3>
+          <p>High-performance clean-agent systems designed for rapid fire detection and suppression in harsh industrial environments.</p>
+          <a href="#" class="btn-primary small">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDUSTRIES ===== -->
+  <section class="industries" id="industries">
+    <div class="container">
+      <h2 class="section-title">Industries Served</h2>
+      <div class="industry-grid">
+        <div class="industry-card">
+          <i class="fas fa-microchip"></i>
+          <img src="images/6.jpg" alt="CNC Machine">
+          <h3>CNC Machines</h3>
+          <p>Precision fire suppression for machining centers, lathes, and milling equipment to prevent costly downtime.</p>
+        </div>
+        <div class="industry-card">
+          <i class="fas fa-hard-hat"></i>
+          <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=900&q=80" alt="Mining Equipment">
+          <h3>Mining Equipment</h3>
+          <p>Heavy-duty systems for excavators, haul trucks, and conveyors in underground and surface mining.</p>
+        </div>
+        <div class="industry-card">
+          <i class="fas fa-wind"></i>
+          <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=900&q=80" alt="Wind Turbines">
+          <h3>Wind Turbines</h3>
+          <p>Fire protection for nacelles, generators, and control cabinets in onshore and offshore turbines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE ===== -->
+  <section class="why-choose">
+    <div class="container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="feature-grid">
+        <div class="feature"><i class="fas fa-certificate"></i><span>Certified Technicians</span></div>
+        <div class="feature"><i class="fas fa-bolt"></i><span>Fast Response Time</span></div>
+        <div class="feature"><i class="fas fa-star"></i><span>Industry Experience</span></div>
+        <div class="feature"><i class="fas fa-check-circle"></i><span>High-Quality Installation</span></div>
+        <div class="feature"><i class="fas fa-headset"></i><span>Reliable Customer Support</span></div>
+        <div class="feature"><i class="fas fa-calendar-alt"></i><span>Preventive Maintenance Programs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title">What Our Clients Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card"><i class="fas fa-quote-left"></i><p>"FireShield Pro installed systems across our 3 CNC facilities. Their expertise and response time are unmatched."</p><span>— Midwest Manufacturing</span></div>
+        <div class="testimonial-card"><i class="fas fa-quote-left"></i><p>"We trust FireShield for all our mining equipment protection. They keep our operations safe and compliant."</p><span>— Rocky Mountain Mining</span></div>
+        <div class="testimonial-card"><i class="fas fa-quote-left"></i><p>"Their team understands the unique challenges of wind turbine fire protection. Highly recommended."</p><span>— Green Energy Solutions</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EMERGENCY CTA ===== -->
+  <section class="emergency">
+    <div class="container emergency-box">
+      <h2>Need Emergency Fire Suppression Service?</h2>
+      <a href="#" class="btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number">
+            <textarea rows="4" placeholder="How can we help?"></textarea>
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <p><i class="fas fa-phone-alt"></i> +1 (888) 555-FIRE</p>
+          <p><i class="fas fa-envelope"></i> info@fireshieldpro.com</p>
+          <p><i class="fas fa-clock"></i> Mon–Fri 8am–6pm · 24/7 emergency</p>
+          <p><i class="fas fa-map-marker-alt"></i> Service: Nationwide United States</p>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d242117.68101267706!2d-74.2598647021076!3d40.69714943869911!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1700000000000" width="100%" height="250" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2><i class="fas fa-shield-alt" style="color:#e85d2c; margin-right:8px;"></i>FireShield Pro</h2>
+        <p>Industrial fire suppression experts</p>
+        <div class="socials">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links"><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#systems">Systems</a><a href="#industries">Industries</a></div>
+      <div class="footer-links"><h4>Services</h4><a href="#">Installation</a><a href="#">Maintenance</a><a href="#">Inspections</a><a href="#">Emergency</a></div>
+      <div class="footer-contact"><h4>Contact</h4><p><i class="fas fa-phone"></i> +1 (888) 555-FIRE</p><p><i class="fas fa-envelope"></i> info@fireshieldpro.com</p></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 FireShield Pro. All rights reserved. Protecting U.S. industry.</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
